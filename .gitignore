@@ -1,0 +1,13 @@
+.idea/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Large experiment outputs and local checkpoints should be shared via release links or external storage.
+experiments/pretrained_models/
+experiments/results/
+results/
+checkpoints/
